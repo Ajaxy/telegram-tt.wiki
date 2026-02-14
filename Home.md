@@ -2,4 +2,4 @@ Welcome to the **Telegram Air** (Web A) wiki!
 
 ### Articles
 
-- **[Fasterdom: Optimized Browser Rendering](https://telegra.ph/Fasterdom-Optimized-Browser-Rendering-11-17)**
+- **[Fasterdom: Optimized Browser Rendering](https://ajaxy.github.io/teact/fasterdom/)**
